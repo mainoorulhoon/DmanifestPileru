@@ -25,7 +25,7 @@ const BRAND = {
     role: "Stall Owner — D' 11:11 Manifest Pileru",
     bio: 'Small-batch cheesecakes, fudgy brownies, Turkish kunafas, tres leches, salankatia, and loaded bowls crafted for late-night cravings and celebrations.',
     phone: '+91 97038 54077',
-    whatsappNumber: '91919703854077',
+    whatsappNumber: '919703854077',
     instagramHandle: '@d1111manifest',
     instagramUrl: 'https://instagram.com/',
     photo:
