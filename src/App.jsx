@@ -21,11 +21,11 @@ const BRAND = {
   hours: 'Daily: 5:00 PM – 10:00 PM',
   googleMapsUrl: 'https://maps.app.goo.gl/NgBckEoETop96NrA6',
   owner: {
-    name: 'Owner / Founder',
-    role: "Founder — D' 11:11 Manifest",
+    name: 'Dildar Ali Khan',
+    role: "Stall Owner — D' 11:11 Manifest Pileru",
     bio: 'Small-batch cheesecakes, fudgy brownies, Turkish kunafas, tres leches, salankatia, and loaded bowls crafted for late-night cravings and celebrations.',
-    phone: '+91 95155 77994',
-    whatsappNumber: '919515577994',
+    phone: '+91 97038 54077',
+    whatsappNumber: '91919703854077',
     instagramHandle: '@d1111manifest',
     instagramUrl: 'https://instagram.com/',
     photo:
