@@ -26,8 +26,8 @@ const BRAND = {
     bio: 'Small-batch cheesecakes, fudgy brownies, Turkish kunafas, tres leches, salankatia, and loaded bowls crafted for late-night cravings and celebrations.',
     phone: '+91 97038 54077',
     whatsappNumber: '919703854077',
-    instagramHandle: '@d1111manifest',
-    instagramUrl: 'https://instagram.com/',
+    instagramHandle: '@d_11.11manifest',
+    instagramUrl: 'https://www.instagram.com/d_11.11manifest/',
     photo:
       'https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=80',
   },
@@ -222,7 +222,7 @@ export default function App() {
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full border border-cream/50 text-cream font-medium text-sm uppercase tracking-wider hover:bg-cream/10 transition-colors"
             >
               <MapPin className="w-4 h-4" />
-              Find Our Store
+              Find Our Stall
             </a>
           </div>
         </motion.div>
@@ -343,7 +343,7 @@ export default function App() {
                     Opening Hours & Takeaway
                   </h3>
                   <p className="text-cream/75 text-sm">
-                    {BRAND.hours} • {BRAND.takeawayNote}
+                    {BRAND.hours} • {'Extra ₹10 for each takeaway'}
                   </p>
                 </div>
               </div>
@@ -375,7 +375,7 @@ export default function App() {
           <div className="md:col-span-7 p-8 sm:p-12 flex flex-col justify-center">
             <div className="inline-flex items-center gap-2 text-gold text-xs uppercase tracking-[0.22em] font-semibold mb-3">
               <ChefHat className="w-4 h-4" />
-              Meet the Founder
+              Meet the Stall Owner
             </div>
             <h2 className="font-serif text-4xl font-semibold text-espresso mb-1">
               {BRAND.owner.name}
